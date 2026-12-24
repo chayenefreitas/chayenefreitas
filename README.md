@@ -27,7 +27,7 @@
 
 ###
 
-<p align="left">Sou Analista de Sistemas com experiência em desenvolvimento de software, especializada em C# e .NET. Atualmente, atuo na construção e manutenção de sistemas robustos, com foco em soluções de alta qualidade usando ASP.NET MVC, WPF e SQL Server. Estou cursando um MBA em DevXpert Full Stack .NET e sempre buscando aprender novas tecnologias, como Entity Framework Core, Angular e Blazor.</p>
+<p align="left">Sou Analista de Sistemas com experiência em desenvolvimento de software, especializada em C# e .NET. Atualmente, atuo na construção e manutenção de sistemas robustos, com foco em soluções de alta qualidade usando ASP.NET MVC, WPF e SQL Server.</p>
 
 ###
 
